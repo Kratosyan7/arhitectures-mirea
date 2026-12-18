@@ -1,0 +1,8 @@
+исходное состояние: INT=0 LVL=0 RET=0 SP=0 VEC=0 | LVL=0 SP=0
+IRQ1 (Мышь) на команде 0x5F23: INT=1 LVL=0 RET=0 SP=0 VEC=C9 | LVL=0 SP=0
+переход в ПОП Мыши: INT=0 LVL=2 RET=5F24 SP=1 VEC=C9 | LVL=2 SP=1
+IRQ3 (Сканер) в ПОП Мыши — отклонён: INT=0 LVL=2 RET=5F24 SP=1 VEC=191 | LVL=2 SP=1
+IRQ0 (HDD) на команде 0x00FA: INT=1 LVL=2 RET=0 SP=1 VEC=65 | LVL=2 SP=1
+переход в ПОП HDD: INT=0 LVL=1 RET=FB SP=2 VEC=65 | LVL=1 SP=2
+IRET из ПОП HDD: INT=0 LVL=2 RET=5F24 SP=1 VEC=0 | LVL=2 SP=1
+IRET из ПОП Мыши: INT=0 LVL=0 RET=0 SP=0 VEC=0 | LVL=0 SP=0
