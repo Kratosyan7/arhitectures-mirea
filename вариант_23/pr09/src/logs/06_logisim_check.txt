@@ -1,0 +1,30 @@
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr09/src/logisim$ python3 gen_toupper.py
+toupper.circ written
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr09/src/logisim$ python3 make_vectors.py
+vectors written
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr09/src/logisim$ java -jar ../../../../.tools/logisim/logisim.jar toupper.circ -tty stats | tail -1
+26	26	TOTAL (with subcircuits)
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr09/src/logisim$ jjs -J-Djava.awt.headless=true -cp ../../../../.tools/logisim/logisim.jar check.js -- toupper.circ vectors_edges.json
+c	|	is_lower	out
+70	|	1	50
+61	|	1	41
+7a	|	1	5a
+60	|	0	60
+7b	|	0	7b
+41	|	0	41
+5a	|	0	5a
+5f	|	0	5f
+32	|	0	32
+d0	|	0	d0
+bf	|	0	bf
+d1	|	0	d1
+80	|	0	80
+00	|	0	00
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr09/src/logisim$ jjs -J-Djava.awt.headless=true -cp ../../../../.tools/logisim/logisim.jar check.js -- toupper.circ vectors_str_test.json | python3 bytes2str.py
+вход : This is a test.
+выход: THIS IS A TEST.
+изменено байт: 10 из 15
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr09/src/logisim$ jjs -J-Djava.awt.headless=true -cp ../../../../.tools/logisim/logisim.jar check.js -- toupper.circ vectors_str_v23.json | python3 bytes2str.py
+вход : пронин_е_а_икбо_41_25_вариант_23
+выход: пронин_е_а_икбо_41_25_вариант_23
+изменено байт: 0 из 51
