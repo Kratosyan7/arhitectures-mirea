@@ -28,6 +28,7 @@ META = dict(
     teacher="",
     year="2026",
 )
+DEFAULT_META = dict(META)
 FONT = "Times New Roman"
 MONO = "Courier New"
 TEXT_W = Cm(16.5)
@@ -236,8 +237,20 @@ def parse_table(lines):
     return rows
 
 
+def load_meta(base):
+    """Данные титульника: по умолчанию META, переопределяются файлом meta.json в папке варианта
+    (например, вариант_23/meta.json: {"student": "..."})."""
+    import json
+    META.clear()
+    META.update(DEFAULT_META)
+    over = os.path.join(os.path.dirname(os.path.normpath(base)), "meta.json")
+    if os.path.exists(over):
+        META.update(json.load(open(over, encoding="utf-8")))
+
+
 def build(prdir, pdf=False):
     base = os.path.join(ROOT, prdir)
+    load_meta(base)
     src = open(os.path.join(base, "report.md"), encoding="utf-8").read()
     m = re.search(r"<!--\s*num:\s*([^;]+);\s*title:\s*(.*?)\s*-->", src)
     num = m.group(1).strip() if m else prdir[2:].lstrip("0")

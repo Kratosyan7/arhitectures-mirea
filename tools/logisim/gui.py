@@ -24,9 +24,10 @@ ZOOMS = [0.2, 0.5, 0.75, 1.0, 1.33, 1.5, 2.0, 2.5, 3.0, 4.0]
 
 
 def ensure_xvfb():
-    if os.path.exists("/tmp/.X11-unix/X77"):
+    num = os.environ["DISPLAY"].lstrip(":").split(".")[0]   # свой Xvfb на каждый DISPLAY
+    if os.path.exists(f"/tmp/.X11-unix/X{num}"):
         return
-    subprocess.Popen([XVFB, ":77", "-screen", "0", f"{W}x{H}x24", "-nolisten", "tcp"],
+    subprocess.Popen([XVFB, f":{num}", "-screen", "0", f"{W}x{H}x24", "-nolisten", "tcp"],
                      stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
                      stderr=subprocess.DEVNULL, start_new_session=True)
     time.sleep(2)
