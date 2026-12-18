@@ -1,0 +1,3 @@
+Пронин Е.А._ИКБО-41-25_23
+Пронин Е.А._ИКБО-41-25_23
+qemu-riscv64: QEMU: Terminated via GDBstub

@@ -1,0 +1,18 @@
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr08/src/cmake$ cmake -S . -B build-release -DCMAKE_BUILD_TYPE=Release > /dev/null && cmake --build build-release -j 2
+[ 50%] Building ASM object CMakeFiles/hello_world.dir/hello_world.S.o
+[100%] Linking ASM executable hello_world
+[100%] Built target hello_world
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr08/src/cmake$ qemu-riscv64 ./build-release/hello_world
+Пронин Е.А._ИКБО-41-25_23
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr08/src/cmake$ cmake -S . -B build-debug -DCMAKE_BUILD_TYPE=Debug > /dev/null && cmake --build build-debug -j 2
+[ 50%] Building ASM object CMakeFiles/hello_world.dir/hello_world.S.o
+[100%] Linking ASM executable hello_world
+[100%] Built target hello_world
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr08/src/cmake$ qemu-riscv64 ./build-debug/hello_world
+Пронин Е.А._ИКБО-41-25_23
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr08/src/cmake$ ls -l build-release/hello_world build-debug/hello_world
+-rwxrwxr-x 1 ashot ashot 6824 Dec 18 16:16 build-debug/hello_world
+-rwxrwxr-x 1 ashot ashot 4808 Dec 18 16:16 build-release/hello_world
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr08/src/cmake$ file -b build-release/hello_world; file -b build-debug/hello_world
+ELF 64-bit LSB executable, UCB RISC-V, RVC, double-float ABI, version 1 (SYSV), statically linked, BuildID[sha1]=787aad72fd3dd3960174c29fbb0591963c0a5047, stripped
+ELF 64-bit LSB executable, UCB RISC-V, RVC, double-float ABI, version 1 (SYSV), statically linked, BuildID[sha1]=040636611e00dcb0a6e8ce02dc52cd2200cd7351, with debug_info, not stripped

@@ -1,0 +1,4 @@
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr08/src/main_app$ qemu-riscv64 -g 2323 ./main_app_debug
+Пронин Е.А._ИКБО-41-25_23
+Пронин Е.А._ИКБО-41-25_23
+qemu-riscv64: QEMU: Terminated via GDBstub

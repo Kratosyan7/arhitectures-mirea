@@ -1,0 +1,41 @@
+(gdb) stepi
+13	        la   a1, helloworld  # a1 = адрес начала строки
+(gdb) info registers a0 pc
+a0             0x1	1
+pc             0x100ec	0x100ec <main_app+4>
+(gdb) stepi
+0x00000000000100f0	13	        la   a1, helloworld  # a1 = адрес начала строки
+(gdb) info registers a1 pc
+a1             0x110ec	69868
+pc             0x100f0	0x100f0 <main_app+8>
+(gdb) stepi
+14	        addi a2, x0, 38      # a2 = длина строки в байтах UTF-8 (38)
+(gdb) info registers a1 pc
+a1             0x11104	69892
+pc             0x100f4	0x100f4 <main_app+12>
+(gdb) x/s $a1
+0x11104:	"Пронин Е.А._ИКБО-41-25_23\nA6"
+(gdb) x/8xb $a1
+0x11104:	0xd0	0x9f	0xd1	0x80	0xd0	0xbe	0xd0	0xbd
+(gdb) x/4xg $sp
+0x2aaaab2a9e60:	0x0000000000000001	0x00002aaaab2aa2e9
+0x2aaaab2a9e70:	0x0000000000000000	0x00002aaaab2aa2fa
+(gdb) stepi
+15	        addi a7, x0, 64      # a7 = 64 – номер вызова write
+(gdb) info registers a2 pc
+a2             0x26	38
+pc             0x100f8	0x100f8 <main_app+16>
+(gdb) stepi
+16	        ecall                # обращение к ядру: печать строки
+(gdb) info registers a7 pc
+a7             0x40	64
+pc             0x100fc	0x100fc <main_app+20>
+(gdb) x/i $pc
+=> 0x100fc <main_app+20>:	ecall
+(gdb) stepi
+17	        j    main_app        # exit убран – возвращаемся к началу
+(gdb) info registers a0 pc
+a0             0x26	38
+pc             0x10100	0x10100 <main_app+24>
+(gdb) x/i $pc
+=> 0x10100 <main_app+24>:	j	0x100e8 <main_app>

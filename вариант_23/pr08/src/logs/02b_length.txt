@@ -1,0 +1,16 @@
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr08/src/hello$ riscv64-linux-gnu-objdump -s -j .data hello_world
+
+hello_world:     file format elf64-littleriscv
+
+Contents of section .data:
+ 1110c d09fd180 d0bed0bd d0b8d0bd 20d0952e  ............ ...
+ 1111c d0902e5f d098d09a d091d09e 2d34312d  ..._........-41-
+ 1112c 32355f32 330a                        25_23.          
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr08/src/hello$ sed 's/x0, 38/x0, 26/' hello_world.S > len26.S && riscv64-linux-gnu-as -o len26.o len26.S && riscv64-linux-gnu-ld -o len26 len26.o
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr08/src/hello$ qemu-riscv64 ./len26 | od -c | tail -3
+0000000 320 237 321 200 320 276 320 275 320 270 320 275     320 225   .
+0000020 320 220   .   _ 320 230 320 232 320 221
+0000032
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr08/src/hello$ qemu-riscv64 ./len26; echo
+Пронин Е.А._ИКБ
+ashot@linux:~/Documents/arhitectures-mirea/вариант_23/pr08/src/hello$ rm -f len26 len26.o len26.S
