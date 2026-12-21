@@ -1,0 +1,22 @@
+ashot@linux:~/вариант_23/pr12$ nvidia-smi --query-gpu=index,name,pci.device_id,memory.total,clocks.max.sm,clocks.max.memory,pcie.link.gen.max,pcie.link.width.max,power.limit,driver_version --format=csv
+index, name, pci.device_id, memory.total [MiB], clocks.max.sm [MHz], clocks.max.memory [MHz], pcie.link.gen.max, pcie.link.width.max, power.limit [W], driver_version
+0, NVIDIA GeForce RTX 3060, 0x248710DE, 12288 MiB, 2100 MHz, 7501 MHz, 3, 16, 170.00 W, 580.173.02
+1, NVIDIA GeForce RTX 3060, 0x248710DE, 12288 MiB, 2100 MHz, 7501 MHz, 3, 16, 170.00 W, 580.173.02
+ashot@linux:~/вариант_23/pr12$ nvidia-smi -q -i 0 | grep -E "Product Architecture|GPU Part Number|Bus Id"
+    Product Architecture                               : Ampere
+    GPU Part Number                                    : 2487-150-A1
+        Bus Id                                         : 00000000:05:00.0
+ashot@linux:~/вариант_23/pr12$ lscpu | grep -E "Model name|^CPU\(s\)|Thread|Core|Socket|max MHz"
+CPU(s):                                  28
+Model name:                              Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      14
+Socket(s):                               1
+CPU(s) scaling MHz:                      42%
+CPU max MHz:                             3600.0000
+ashot@linux:~/вариант_23/pr12$ nvidia-smi --query-gpu=index,utilization.gpu,memory.used --format=csv
+index, utilization.gpu [%], memory.used [MiB]
+0, 0 %, 5740 MiB
+1, 0 %, 2837 MiB
+ashot@linux:~/вариант_23/pr12$ uptime
+ 23:31:00 up 5 days,  9:50,  2 users,  load average: 6.99, 8.23, 6.34

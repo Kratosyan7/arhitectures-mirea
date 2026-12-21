@@ -1,0 +1,35 @@
+ashot@linux:~/вариант_23/pr12/src$ python bench.py results
+adapter: {'vendor': 'nvidia', 'architecture': 'ampere', 'renderer': 'ANGLE (NVIDIA, Vulkan 1.4.312 (NVIDIA NVIDIA GeForce RTX 3060 (0x00002487)), NVIDIA)', 'ua': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36', 'cores': 3}
+640x360 run 0: cpu=209.0 ms gpu=13.40 ms speedup=15.60x mean=0.077 max=249 diffpx=0.583%
+640x360 run 1: cpu=225.9 ms gpu=7.40 ms speedup=30.53x mean=0.077 max=249 diffpx=0.583%
+640x360 run 2: cpu=195.7 ms gpu=4.30 ms speedup=45.51x mean=0.077 max=249 diffpx=0.583%
+640x360 run 3: cpu=221.9 ms gpu=4.30 ms speedup=51.60x mean=0.077 max=249 diffpx=0.583%
+640x360 run 4: cpu=192.9 ms gpu=4.90 ms speedup=39.37x mean=0.077 max=249 diffpx=0.583%
+640x360 run 5: cpu=176.4 ms gpu=5.50 ms speedup=32.07x mean=0.077 max=249 diffpx=0.583%
+1280x720 run 0: cpu=797.3 ms gpu=21.50 ms speedup=37.08x mean=0.076 max=244 diffpx=0.577%
+1280x720 run 1: cpu=816.4 ms gpu=19.50 ms speedup=41.87x mean=0.076 max=244 diffpx=0.577%
+1280x720 run 2: cpu=693.8 ms gpu=12.80 ms speedup=54.20x mean=0.076 max=244 diffpx=0.577%
+1280x720 run 3: cpu=704.3 ms gpu=15.20 ms speedup=46.34x mean=0.076 max=244 diffpx=0.577%
+1280x720 run 4: cpu=746.5 ms gpu=14.40 ms speedup=51.84x mean=0.076 max=244 diffpx=0.577%
+1280x720 run 5: cpu=728.8 ms gpu=20.20 ms speedup=36.08x mean=0.076 max=244 diffpx=0.577%
+1920x1080 run 0: cpu=1612.2 ms gpu=44.90 ms speedup=35.91x mean=0.087 max=250 diffpx=0.663%
+1920x1080 run 1: cpu=1590.3 ms gpu=55.30 ms speedup=28.76x mean=0.087 max=250 diffpx=0.663%
+1920x1080 run 2: cpu=1572.2 ms gpu=43.30 ms speedup=36.31x mean=0.087 max=250 diffpx=0.663%
+1920x1080 run 3: cpu=1572.5 ms gpu=41.60 ms speedup=37.80x mean=0.087 max=250 diffpx=0.663%
+1920x1080 run 4: cpu=1555.6 ms gpu=37.20 ms speedup=41.82x mean=0.087 max=250 diffpx=0.663%
+1920x1080 run 5: cpu=1567.9 ms gpu=38.70 ms speedup=40.51x mean=0.087 max=250 diffpx=0.663%
+2560x1440 run 0: cpu=2759.7 ms gpu=73.30 ms speedup=37.65x mean=0.076 max=251 diffpx=0.588%
+2560x1440 run 1: cpu=2912.3 ms gpu=69.60 ms speedup=41.84x mean=0.076 max=251 diffpx=0.588%
+2560x1440 run 2: cpu=2796.0 ms gpu=67.30 ms speedup=41.55x mean=0.076 max=251 diffpx=0.588%
+2560x1440 run 3: cpu=2831.8 ms gpu=67.80 ms speedup=41.77x mean=0.076 max=251 diffpx=0.588%
+3840x2160 run 0: cpu=7487.4 ms gpu=159.80 ms speedup=46.85x mean=0.084 max=250 diffpx=0.659%
+3840x2160 run 1: cpu=6147.6 ms gpu=115.40 ms speedup=53.27x mean=0.084 max=250 diffpx=0.659%
+3840x2160 run 2: cpu=6243.4 ms gpu=119.70 ms speedup=52.16x mean=0.084 max=250 diffpx=0.659%
+3840x2160 run 3: cpu=6343.1 ms gpu=116.10 ms speedup=54.63x mean=0.084 max=250 diffpx=0.659%
+7680x4320 run 0: cpu=25036.9 ms gpu=591.20 ms speedup=42.35x mean=0.080 max=251 diffpx=0.622%
+7680x4320 run 1: cpu=23000.2 ms gpu=515.40 ms speedup=44.63x mean=0.080 max=251 diffpx=0.622%
+7680x4320 run 2: cpu=22922.3 ms gpu=501.30 ms speedup=45.73x mean=0.080 max=251 diffpx=0.622%
+final 1920x1080: cpu=1443.3 ms gpu=72.40 ms speedup=19.94x mean=0.087 max=250 diffpx=0.663%
+гистограмма |CPU-GPU| (макс. по RGB), пикселей: {'0': 2059850, '1': 6609, '2-16': 3854, '17-64': 1703, '>64': 1584}
+diag 1920x1080: cpu=1093.2 ms gpu=46.70 ms speedup=23.41x mean=0.016 max=158 diffpx=0.388%
+итерации: различаются у 0.388 % пикселей, среднее CPU 89.41, GPU 89.41

@@ -1,0 +1,3 @@
+ashot@linux:~/вариант_23/pr12/src$ python shots.py
+page_variant: 1920x1080 cpu=1457.9 ms gpu=35.5 ms speedup=41.07x mean=0.087 max=250
+page_3840x2160: 3840x2160 cpu=5493.1 ms gpu=125.6 ms speedup=43.73x mean=0.084 max=250
