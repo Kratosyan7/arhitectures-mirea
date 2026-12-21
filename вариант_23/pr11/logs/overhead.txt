@@ -1,0 +1,16 @@
+ashot@linux:~/pr11$ python -m src.measure_overhead
+Накладные расходы multiprocessing.Pool (медиана из 10 замеров)
+  p = 2: 7.7 мс
+  p = 4: 11.0 мс
+  p = 6: 15.0 мс
+
+Разложение времени parallel_integration_openmp (вариант, N = 12,000,000), с:
+  p |  всего | старт 1-го | старт посл. | счёт min | счёт max | сбор+закр.
+  2 |  3.022 |      0.005 |       0.005 |    2.978 |    3.013 |      0.004
+  4 |  1.547 |      0.007 |       0.008 |    1.455 |    1.536 |      0.004
+  6 |  1.047 |      0.024 |       0.025 |    0.957 |    1.018 |      0.005
+ashot@linux:~/pr11$ time mpiexec -n 6 python -c "from mpi4py import MPI"
+
+real	0m0.172s
+user	0m0.465s
+sys	0m0.427s

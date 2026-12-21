@@ -1,0 +1,22 @@
+ashot@linux:~/pr11$ ../.tools/venv/bin/pip install -e . --dry-run
+Obtaining file:///mnt/raid/ashot/arhitectures-mirea/%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82_23/pr11
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: matplotlib>=3.5.0 in /home/ashot/Documents/arhitectures-mirea/.tools/venv/lib/python3.12/site-packages (from parallel-integration==1.0.0) (3.11.2)
+Requirement already satisfied: mpi4py>=3.1.0 in /home/ashot/Documents/arhitectures-mirea/.tools/venv/lib/python3.12/site-packages (from parallel-integration==1.0.0) (4.1.2)
+Requirement already satisfied: numpy>=1.21.0 in /home/ashot/Documents/arhitectures-mirea/.tools/venv/lib/python3.12/site-packages (from parallel-integration==1.0.0) (2.5.4)
+Would install parallel-integration-1.0.0
+ashot@linux:~/pr11$ python -c "import numpy, matplotlib, mpi4py, sys; print(sys.version.split()[0], numpy.__version__, matplotlib.__version__, mpi4py.__version__)"
+3.12.3 2.5.4 3.11.2 4.1.2
+ashot@linux:~/pr11$ mpiexec --version | head -3
+HYDRA build details:
+    Version:                                 5.0.2
+    Release Date:                            Fri Sep 25 20:45:26 UTC 2026
