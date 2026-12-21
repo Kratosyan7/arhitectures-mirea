@@ -1,0 +1,52 @@
+######## Ghidra decompile: my_replpunct ########
+// entry point: 00010652
+
+long my_replpunct(byte *param_1,byte *param_2)
+
+{
+  byte bVar1;
+  byte *pbVar2;
+  
+  gp = &__global_pointer_;
+  pbVar2 = param_2;
+  do {
+    while( true ) {
+      bVar1 = *param_1;
+      param_1 = param_1 + 1;
+      if (((long)(int)(bVar1 - 0x21) & 0xffU) < 0x40) break;
+      if ((byte)(bVar1 + 0x85) < 4) goto LAB_00010692;
+      *pbVar2 = bVar1;
+      pbVar2 = pbVar2 + 1;
+      if (bVar1 == 0) {
+        return (long)((int)pbVar2 - (int)param_2);
+      }
+    }
+    if ((0xfc000000fe007fffU >> ((long)(int)(bVar1 - 0x21) & 0x3fU) & 1) == 0) {
+      *pbVar2 = bVar1;
+      pbVar2 = pbVar2 + 1;
+    }
+    else {
+LAB_00010692:
+      *pbVar2 = 0x2e;
+      pbVar2 = pbVar2 + 1;
+    }
+  } while( true );
+}
+
+
+
+######## Ghidra decompile: main ########
+// entry point: 000104d4
+
+undefined8 main(void)
+
+{
+  undefined8 uVar1;
+  
+  gp = &__global_pointer_;
+  uVar1 = my_replpunct(tstStr,outStr);
+  ___printf_chk(2,"in : %s\nout: %s\nlen: %d\n",tstStr,outStr,uVar1);
+  return 0;
+}
+
+

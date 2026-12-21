@@ -1,0 +1,19 @@
+ashot@linux:~/pr10/src$ qemu-riscv64 ./replpunct_bench 3000000 7
+in: "Hello, RISC-V!"
+  my_replpunct (C -O2)   -> "Hello. RISC.V."  len=15
+  punct_branch (asm)     -> "Hello. RISC.V."  len=15
+  punct_nobranch (asm)   -> "Hello. RISC.V."  len=15
+  punct_table (asm)      -> "Hello. RISC.V."  len=15
+
+проверка по ispunct() на байтах 1..255:
+  my_replpunct (C -O2)   255/255 совпадений (знаков препинания: 32)
+  punct_branch (asm)     255/255 совпадений (знаков препинания: 32)
+  punct_nobranch (asm)   255/255 совпадений (знаков препинания: 32)
+  punct_table (asm)      255/255 совпадений (знаков препинания: 32)
+
+вызовов в замере: 3000000, замеров: 7
+реализация               мин, с  медиана, с  макс, с  нс/вызов
+my_replpunct (C -O2)     0.4167     0.4200   0.4217     140.0
+punct_branch (asm)       0.3431     0.3483   0.3661     116.1
+punct_nobranch (asm)     0.3249     0.3277   0.3373     109.2
+punct_table (asm)        0.2372     0.2407   0.2427      80.2

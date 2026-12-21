@@ -1,0 +1,5 @@
+impl,ns_per_call
+my_replpunct (C -O2),140.0
+punct_branch (asm),116.1
+punct_nobranch (asm),109.2
+punct_table (asm),80.2

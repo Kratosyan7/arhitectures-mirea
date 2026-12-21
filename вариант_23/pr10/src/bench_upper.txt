@@ -1,0 +1,13 @@
+ashot@linux:~/pr10/src$ qemu-riscv64 ./bench_upper 2000000 7
+строка (45 симв.): ProninRiscVassemblerUppercaseTimingTestString
+  toupper1: bgt+blt    -> PRONINRISCVASSEMBLERUPPERCASETIMINGTESTSTRING (len=46)
+  toupper2: one bltu   -> PRONINRISCVASSEMBLERUPPERCASETIMINGTESTSTRING (len=46)
+  toupper3: andi 0xDF  -> PRONINRISCVASSEMBLERUPPERCASETIMINGTESTSTRING (len=46)
+вызовов в замере: 2000000, замеров: 7
+
+версия                 мин, с  медиана, с  макс, с  нс/вызов
+toupper1: bgt+blt      0.3817     0.3950   0.4330     197.5
+toupper2: one bltu     0.3316     0.3388   0.3768     169.4
+toupper3: andi 0xDF    0.2977     0.2993   0.3010     149.6
+
+относительно toupper1: toupper2 = 0.86, toupper3 = 0.76

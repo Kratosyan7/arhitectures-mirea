@@ -27,3 +27,6 @@ pr*/src/logisim/preview_*.png
 вариант_*/pr10/src/creditcardpie
 вариант_*/pr10/src/creditcard_probe
 вариант_*/pr10/src/*.objdump
+вариант_*/pr10/src/replpunct_bench
+вариант_*/pr10/src/replpunct_O2
+вариант_*/pr10/src/uppercanary

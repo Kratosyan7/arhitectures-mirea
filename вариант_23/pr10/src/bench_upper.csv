@@ -1,0 +1,4 @@
+variant,ns_per_call
+toupper1 (bgt+blt),197.5
+toupper2 (одно bltu),169.4
+toupper3 (маска 0xDF),149.6

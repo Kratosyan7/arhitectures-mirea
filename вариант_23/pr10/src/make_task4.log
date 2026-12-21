@@ -1,0 +1,6 @@
+ashot@linux:~/pr10/src$ make task4 OVERRIDE_ADDR=0x0000000000010120
+riscv64-linux-gnu-gcc -mno-relax -DOVERRIDE_ADDR=0x0000000000010120 -c creditcard.S -o creditcard.o
+riscv64-linux-gnu-gcc -mno-relax -c upper.S -o upper.o
+riscv64-linux-gnu-ld -o creditcard creditcard.o upper.o
+riscv64-linux-gnu-ld -pie -o creditcardpie creditcard.o upper.o
+riscv64-linux-gnu-gcc -o uppercanary -fstack-protector-all -O3 upper.c

@@ -1,0 +1,11 @@
+ashot@linux:~/pr10/src$ make task3
+riscv64-linux-gnu-gcc -O2 -static -mno-relax -o ghidra_restored ghidra_restored.c
+ashot@linux:~/pr10/src$ qemu-riscv64 ./ghidra_restored
+in : Hello, RISC-V!
+out: Hello. RISC.V.
+len: 15
+ispunct check: 255/255
+ashot@linux:~/pr10/src$ qemu-riscv64 ./replpunct_O2
+in : Hello, RISC-V!
+out: Hello. RISC.V.
+len: 15

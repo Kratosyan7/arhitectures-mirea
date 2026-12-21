@@ -1,0 +1,182 @@
+openjdk version "21.0.13" 2026-10-20 LTS
+OpenJDK Runtime Environment Temurin-21.0.13+9 (build 21.0.13+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13+9 (build 21.0.13+9-LTS, mixed mode, sharing)
+openjdk version "21.0.13" 2026-10-20 LTS
+OpenJDK Runtime Environment Temurin-21.0.13+9 (build 21.0.13+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13+9 (build 21.0.13+9-LTS, mixed mode)
+INFO  Using log config file: jar:file:/mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/ashot/.config/ghidra/ghidra_11.4.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/ashot/.config/ghidra/ghidra_11.4.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1834 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Starting cache cleanup: /var/tmp/ashot-ghidra/fscache2 (FileCacheMaintenanceDaemon)  
+INFO  Finished cache cleanup, estimated storage used: 0 (FileCacheMaintenanceDaemon)  
+INFO  Headless startup complete (10202 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /tmp/gh23/in
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/Jython/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /mnt/raid/ashot/arhitectures-mirea/.tools/ghidra/ghidra_11.4.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating temporary project: /tmp/gh23/proj/pr10v23 (HeadlessAnalyzer)  
+INFO  Creating project: /tmp/gh23/proj/pr10v23 (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /tmp/gh23/proj/pr10v23 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///tmp/gh23/in/replpunct_O2 (HeadlessAnalyzer)  
+INFO  Using Loader: Executable and Linking Format (ELF) (AutoImporter)  
+INFO  Using Language/Compiler: RISCV:LE:64:RV64GC:gcc (AutoImporter)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (AutoImporter)  
+INFO  Additional info:
+Loading file:///tmp/gh23/in/replpunct_O2?MD5=a112911cdcd3491d4f49f8bd0199b7ef...
+Skipping segment[0, null] included by section .bss
+Unsupported Thread-Local Symbol not loaded: thread_arena
+Unsupported Thread-Local Symbol not loaded: tcache
+Unsupported Thread-Local Symbol not loaded: tcache_shutting_down
+Unsupported Thread-Local Symbol not loaded: _nl_current_LC_CTYPE
+Unsupported Thread-Local Symbol not loaded: __libc_errno
+Unsupported Thread-Local Symbol not loaded: _nl_current_LC_NUMERIC
+Unsupported Thread-Local Symbol not loaded: __libc_dlerror_result
+Unsupported Thread-Local Symbol not loaded: errno
+Unsupported Thread-Local Symbol not loaded: __libc_tsd_CTYPE_TOLOWER
+Unsupported Thread-Local Symbol not loaded: __libc_tsd_CTYPE_B
+Unsupported Thread-Local Symbol not loaded: __libc_tsd_LOCALE
+Unsupported Thread-Local Symbol not loaded: __libc_tsd_CTYPE_TOUPPER
+Setting block .tdata to read-only
+Setting block .preinit_array to read-only
+Setting block .init_array to read-only
+Setting block .fini_array to read-only
+Setting block .data.rel.ro to read-only
+------------------------------------------------
+
+ (AutoImporter)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///tmp/gh23/in/replpunct_O2 (HeadlessAnalyzer)  
+INFO  DWARF external debug information found: ExternalDebugInfo [filename=null, crc=0, hash=673e5676476e9f17c35cf5695204566dcc38a483] (ExternalDebugFileSectionProvider)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+WARN  Decompiling 0001b11c, pcode error at 0005abf0: Unable to resolve constructor at 0005abf0 (DecompileCallback)  
+WARN  Decompiling 0001b11c, pcode error at 0005b2b4: Unable to resolve constructor at 0005b2b4 (DecompileCallback)  
+WARN  Decompiling 0001b11c, pcode error at 0005b31c: Unable to resolve constructor at 0005b31c (DecompileCallback)  
+WARN  Decompiling 0001b11c, pcode error at 0005ef00: Unable to resolve constructor at 0005ef00 (DecompileCallback)  
+WARN  Decompiling 0001b11c, pcode error at 0012d258: Could not follow disassembly flow into non-existing memory at 0012d258 (DecompileCallback)  
+WARN  Decompiling 0001b11c, pcode error at 0005ac26: Unable to resolve constructor at 0005ac26 (DecompileCallback)  
+WARN  Decompiling 0001b11c, pcode error at 00152970: Could not follow disassembly flow into non-existing memory at 00152970 (DecompileCallback)  
+WARN  Decompiling 0001b11c, pcode error at 00085678: Unable to resolve constructor at 00085678 (DecompileCallback)  
+WARN  Decompiling 000563d6, pcode error at 00056818: Could not follow disassembly flow into non-existing memory at 00056818 (DecompileCallback)  
+INFO  Packed database cache: /var/tmp/ashot-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Multiple function definitions for __sigsetjmp at 00010cec found.  No function signature applied. (ApplyFunctionDataTypesCmd)  
+INFO  Applied data type archive: generic_clib_64 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: generic_clib_64 (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.796 secs
+    Apply Data Archives                        1.897 secs
+    Call Convention ID                         3.216 secs
+    Call-Fixup Installer                       0.084 secs
+    Create Address Tables                      0.321 secs
+    Create Address Tables - One Time           0.056 secs
+    Create Function                            0.004 secs
+    DWARF                                      0.016 secs
+    Data Reference                             0.174 secs
+    Decompiler Switch Analysis                55.203 secs
+    Demangler GNU                              0.180 secs
+    Disassemble Entry Points                   3.236 secs
+    Disassemble Entry Points - One Time        0.004 secs
+    Embedded Media                             0.048 secs
+    External Entry References                  0.010 secs
+    Function Start Search                      0.049 secs
+    GCC Exception Handlers                     1.316 secs
+    Non-Returning Functions - Discovered       0.027 secs
+    Non-Returning Functions - Known            0.038 secs
+    RISCV Constant Reference Analyzer          6.288 secs
+    Reference                                  0.336 secs
+    Shared Return Calls                        0.221 secs
+    Stack                                      3.902 secs
+    Subroutine References                      0.044 secs
+    Subroutine References - One Time           0.000 secs
+-----------------------------------------------------
+     Total Time   77 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///tmp/gh23/in/replpunct_O2 (HeadlessAnalyzer)  
+INFO  SCRIPT: /tmp/gh23/in/DecompileTargets.py (HeadlessAnalyzer)  
+
+######## Ghidra decompile: my_replpunct ########
+// entry point: 00010652
+
+long my_replpunct(byte *param_1,byte *param_2)
+
+{
+  byte bVar1;
+  byte *pbVar2;
+  
+  gp = &__global_pointer_;
+  pbVar2 = param_2;
+  do {
+    while( true ) {
+      bVar1 = *param_1;
+      param_1 = param_1 + 1;
+      if (((long)(int)(bVar1 - 0x21) & 0xffU) < 0x40) break;
+      if ((byte)(bVar1 + 0x85) < 4) goto LAB_00010692;
+      *pbVar2 = bVar1;
+      pbVar2 = pbVar2 + 1;
+      if (bVar1 == 0) {
+        return (long)((int)pbVar2 - (int)param_2);
+      }
+    }
+    if ((0xfc000000fe007fffU >> ((long)(int)(bVar1 - 0x21) & 0x3fU) & 1) == 0) {
+      *pbVar2 = bVar1;
+      pbVar2 = pbVar2 + 1;
+    }
+    else {
+LAB_00010692:
+      *pbVar2 = 0x2e;
+      pbVar2 = pbVar2 + 1;
+    }
+  } while( true );
+}
+
+
+
+######## Ghidra decompile: main ########
+// entry point: 000104d4
+
+undefined8 main(void)
+
+{
+  undefined8 uVar1;
+  
+  gp = &__global_pointer_;
+  uVar1 = my_replpunct(tstStr,outStr);
+  ___printf_chk(2,"in : %s\nout: %s\nlen: %d\n",tstStr,outStr,uVar1);
+  return 0;
+}
+
+
+INFO  ANALYZING changes made by post scripts: file:///tmp/gh23/in/replpunct_O2 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///tmp/gh23/in/replpunct_O2 (HeadlessAnalyzer)  
+INFO  REPORT: Save succeeded for: /replpunct_O2 (pr10v23:/replpunct_O2) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
